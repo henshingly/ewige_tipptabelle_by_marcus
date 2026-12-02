@@ -9,6 +9,7 @@ Autor: Marcus ([BC Erlbach](http://www.bcerlbach.de/)), hier für **PHP 8** und 
 ## Voraussetzungen
 
 - [LMO](https://github.com/henshingly/lmo_php8) **ab Version 4.2.0** mit Tippspiel-Addon (`addon/tipp`)
+- PHP 8.2 oder neuer mit den PHP-Erweiterungen des LMO (`mbstring`, `session`, `json`), weitere werden nicht benötigt
 - Archivierte Auswertungen im Ordner `addon/tipp/archiv/`, benannt nach dem Muster `gesamtXXYY.aus`
   (z. B. `gesamt2324.aus` für die Saison 2023/24)
 - Optional: die aktuelle Saison (`addon/tipp/tipps/auswert/gesamt.aus`) kann mit eingebunden werden
